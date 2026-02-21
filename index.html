@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic form with constraints</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Remixicons cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+
+</head>
+<body>
+
+    <div id="main">
+        <div id="theme">
+            <i class="ri-sun-fill"></i>
+        </div>
+
+        <fieldset>
+            <legend>Form</legend>
+            
+            <form action="#" id="form">
+                <input type="text" placeholder="Your name" name="myName" id="myName">
+                <div class="nameError" id="divBox1">
+                    <span>**Name should be more than 3 letters**</span>
+                </div>
+                <textarea name="" id="info" placeholder="More info about you"></textarea>
+                <div class="textError" id = "divBox2">
+                    <span>**Cannot be empty, Tell us something about you**</span>
+                </div>
+                <input type="file" id="myImg" style="display: none;">
+                <label for="myImg" id="btnFile">Choose file</label>
+                <span id="fileName"></span>
+                <div class="imgError" id = "divBox3">
+                    <span>**Cannot be empty, Select the file of your photo**</span>
+                </div>
+                <button id="submit">Submit</button>
+            </form>
+        </fieldset>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
